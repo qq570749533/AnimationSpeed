@@ -1,4 +1,22 @@
-# AnimationSpeed
+# Animation Speed
+
+Animation Speed：更改 iOS UI 动画速度（TrollStore / 越狱），复刻自 DevelopCubeLab/AnimationSpeed
+
+## 基本信息
+
+- 包名：`com.developlab.animationspeed`
+- 当前版本：`1.0.1`
+- 架构：`iphoneos-arm`
+- 依赖：`firmware (>= 12.2) | ${LIBSWIFT}`
+
+## 功能
+
+- 更改 iOS UI 动画速度。
+- 支持 TrollStore / 越狱环境，复刻自 DevelopCubeLab/AnimationSpeed。
+- 本仓无 CI。
+
+## 详细说明
+
 iOS Utils TrollStore or Jailbreak App change UI animation speed  
 iOS TrollStore App 更改UI速度  
 
